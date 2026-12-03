@@ -1,21 +1,31 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title> Blank </ion-title>
-  </ion-toolbar>
-</ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="main-container">
+    <div class="logo-section">
+      <div class="dart-icon">🎯</div>
+      <h1>DARTS <span>COUNT</span></h1>
+      <p>YOUR DARTS SCORING APP</p>
+    </div>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>
-      Start with Ionic
-      <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a>
-    </p>
+    <div class="menu-buttons">
+      <ion-button expand="block" class="menu-button play-button" routerLink="/game">
+        <ion-icon name="play" slot="start"></ion-icon>
+        HRAŤ
+      </ion-button>
+
+      <ion-button expand="block" class="menu-button" routerLink="/history">
+        <ion-icon name="time-outline" slot="start"></ion-icon>
+        HISTÓRIA
+      </ion-button>
+
+      <ion-button expand="block" class="menu-button" routerLink="/settings">
+        <ion-icon name="settings-outline" slot="start"></ion-icon>
+        NASTAVENIA
+      </ion-button>
+    </div>
+
+    <div class="footer">
+      DARTS COUNT © 2026
+    </div>
   </div>
 </ion-content>
